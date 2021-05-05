@@ -6,4 +6,8 @@ You will need:
 * Python3 on your system.
 * [These][pkgs] Python packages
 
+Follow these pages:
+* [Installation](install)
+* [Recording](record)
+
 [pkgs]: https://github.com/HuangPatrick16777216/piano_video/blob/main/requirements.txt
