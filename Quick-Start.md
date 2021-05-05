@@ -6,4 +6,4 @@ You will need:
 * Python3 on your system.
 * [These](pkgs) Python packages
 
-[pkgs]: https://github.com/HuangPatrick16777216/piano_video/blob/main/requirements.txt
+[pkgs]: requirements.txt
