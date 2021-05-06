@@ -2,3 +2,4 @@
 * [Quick Start](quick-start)
     * [Installation](install)
     * [Recording](record)
+* [Customization](options)
