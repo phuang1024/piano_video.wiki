@@ -2,7 +2,7 @@
 * [Quick Start](quick-start)
     * [Installation](install)
     * [Recording](record)
-* [Customization](options)
+* [Customization and Settings](options)
     * [Files](options-files)
     * [Output](options-output)
     * [Blocks](options-blocks)
