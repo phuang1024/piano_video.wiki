@@ -8,4 +8,5 @@
     * [Blocks](options-blocks)
     * [Piano](options-piano)
     * [Effects](options-effects)
+    * [Text](options-text)
     * [Other](options-other)
