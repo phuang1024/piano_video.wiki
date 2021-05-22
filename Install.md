@@ -1,6 +1,6 @@
 # Installing Piano Video
 
-## Download the Python Programs
+## Download the Piano Video package (written in Python)
 
 * Download the [latest release][latest] (recommended)
 * Or, download the [latest commit][main] (more features, but may be unstable)
