@@ -1,7 +1,7 @@
 # Customization and Settings
 
 Piano Video has many customization options, which are stored in a `.json` file.
-Write your settings, and pass the file with `python main.py -s settings.json`.
+Write your settings, and pass the file with `pvid -s settings.json`.
 
 * [File Options](options-files), controls file input/output paths.
 * [Output Options](options-output), controls output parameters (resolution, fps, etc).
