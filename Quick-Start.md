@@ -9,5 +9,6 @@ You will need:
 Follow these pages:
 * [Installation](install)
 * [Recording](record)
+* [Processing](processing)
 
 [pkgs]: https://github.com/HuangPatrick16777216/piano_video/blob/main/requirements.txt
