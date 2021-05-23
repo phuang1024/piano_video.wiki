@@ -2,6 +2,7 @@
 * [Quick Start](quick-start)
     * [Installation](install)
     * [Recording](record)
+    * [Processing](processing)
 * [Customization and Settings](options)
     * [Files](options-files)
     * [Output](options-output)
