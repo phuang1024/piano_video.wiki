@@ -1,7 +1,7 @@
 # Piano Video
 
-![preview](http://54.241.110.86:8123/assets/large.jpg)
-<sub><sup>Moonlight Sonata Movement 2</sup></sub>
+![preview](https://github.com/HuangPatrick16777216/piano_video/blob/main/images/aeolian_harp.jpg)
+<sub><sup>Chopin Etude Op 25 No 1 "Aeolian Harp"</sup></sub>
 
 * [Quick Start](quick-start)
 * [Detailed Option Docs](options)
