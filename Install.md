@@ -13,7 +13,7 @@
 2. Run `sudo dpkg -i pvid_0.0.1.deb`. Version numbers and file names vary.
 3. Test by typing `pvid` in the terminal.
 
-### Running the Latest Commit
+### Running from a Zip File
 
 1. Extract the `.zip` file downloaded.
 2. Find `main.py`. It will be in the main folder for releases, and inside `src` for the latest commit.
