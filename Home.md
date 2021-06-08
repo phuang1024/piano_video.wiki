@@ -2,6 +2,4 @@
 
 A free and open source piano MIDI visualizer
 
-**Piano Video is currently being re-written as a GUI**
-
-**It is not functional yet**
+The documentation has been moved to [Read The Docs](https://piano-video.readthedocs.io).
